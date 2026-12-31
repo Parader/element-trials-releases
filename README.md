@@ -1,2 +1,3 @@
-# element-trials-releases
-Element Trials test builds and launcher. No source code.
+# Mage Trials: Hearthaven
+
+Game builds and launcher. No source code.
